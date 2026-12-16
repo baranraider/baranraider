@@ -22,14 +22,14 @@ Oyun içi arayüzleri **TypeScript** ile **React** veya **Vue** kullanarak hazı
 
 | `01 / BACKEND` | `02 / ARAYÜZ` |
 | :---: | :---: |
-| FiveM kaynakları ve sunucu sistemleri | TypeScript ile React ve Vue tabanlı NUI |
-| QBCore, Qbox ve ESX entegrasyonları | Özelleştirilebilir araç göstergeleri ve GPS |
-| Sunucu tarafında olay doğrulama | LB Phone için müzik uygulaması |
+| Sunucu taraflı sistemler | Modern NUI geliştirme |
+| Framework entegrasyonları | Responsive arayüz tasarımı |
+| Güvenli event mimarisi | Yeniden kullanılabilir bileşenler |
 
 | `03 / PERFORMANS` | `04 / GELİŞTİRME` |
 | :---: | :---: |
-| İstemci ve sunucuda performans ölçümü | Modüler FiveM kaynakları |
-| Gereksiz işlem yükünü azaltma | Sunucu yönetimi ve ekip takip panelleri |
+| Client/server optimizasyonu | Modüler ve ölçeklenebilir mimari |
+| Performans analizi | Temiz ve sürdürülebilir kod |
 
 <h2>◈ &nbsp; Kullandığım teknolojiler &nbsp; ◈</h2>
 
