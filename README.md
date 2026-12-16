@@ -18,14 +18,18 @@
 Ben **Baran Akıncı**. İzmir’de yaşıyorum ve FiveM sunucuları için sistemler geliştiriyorum.<br/>
 Oyun içi arayüzleri **TypeScript** ile **React** veya **Vue** kullanarak hazırlıyorum.
 
-<h2>◈ &nbsp; Neler geliştiriyorum? &nbsp; ◈</h2>
+<br/>
 
-| Alan | Çalışmalarım |
-| :--- | :--- |
-| `01 / Sunucu` | QBCore, Qbox ve ESX ile çalışan FiveM sistemleri |
-| `02 / NUI` | Özelleştirilebilir araç göstergeleri, GPS ve LB Phone için müzik uygulaması |
-| `03 / Web` | Sunucu yönetimi ve ekip takibi için paneller |
-| `04 / Performans` | İstemci ve sunucu tarafında profil çıkarma ve kaynak optimizasyonu |
+| `01 / BACKEND` | `02 / ARAYÜZ` |
+| :---: | :---: |
+| FiveM kaynakları ve sunucu sistemleri | TypeScript ile React ve Vue tabanlı NUI |
+| QBCore, Qbox ve ESX entegrasyonları | Özelleştirilebilir araç göstergeleri ve GPS |
+| Sunucu tarafında olay doğrulama | LB Phone için müzik uygulaması |
+
+| `03 / PERFORMANS` | `04 / GELİŞTİRME` |
+| :---: | :---: |
+| İstemci ve sunucuda performans ölçümü | Modüler FiveM kaynakları |
+| Gereksiz işlem yükünü azaltma | Sunucu yönetimi ve ekip takip panelleri |
 
 <h2>◈ &nbsp; Kullandığım teknolojiler &nbsp; ◈</h2>
 
